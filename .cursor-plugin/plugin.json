@@ -10,7 +10,7 @@
   "homepage": "https://onefindme.com/mcp",
   "repository": "https://github.com/skazi1976/onefindme-plugin",
   "license": "MIT",
-  "logo": "assets/logo.png",
+  "logo": "https://raw.githubusercontent.com/skazi1976/onefindme-plugin/8563665/assets/logo.png",
   "keywords": [
     "aliexpress",
     "shopping",
